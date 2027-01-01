@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="300" viewBox="0 0 1100 300">
+<defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#292936"/><stop offset=".55" stop-color="#20202A"/><stop offset="1" stop-color="#351e29"/></linearGradient><linearGradient id="line" x1="0" x2="1"><stop stop-color="#FF4D3D" stop-opacity=".05"/><stop offset=".5" stop-color="#FF4D3D"/><stop offset="1" stop-color="#E8E6DF" stop-opacity=".15"/></linearGradient><filter id="glow"><feGaussianBlur stdDeviation="7" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter></defs>
+<rect x="2" y="2" width="1096" height="296" rx="24" fill="url(#g)" stroke="#FF4D3D" stroke-opacity=".65"/>
+<path d="M760 0 L1100 0 L1100 300 L920 300 Z" fill="#FF4D3D" opacity=".045"/><path d="M770 300 L1040 0" stroke="#FF4D3D" stroke-opacity=".25"/><path d="M830 300 L1100 32" stroke="#E8E6DF" stroke-opacity=".12"/>
+<circle cx="80" cy="80" r="4" fill="#FF4D3D" filter="url(#glow)"/><text x="54" y="62" fill="#FF4D3D" font-family="monospace" font-size="15" letter-spacing="4">IDENTITY / 001</text>
+<text x="54" y="135" fill="#E8E6DF" font-family="Arial,sans-serif" font-size="54" font-weight="700">DISHA GIRASE</text>
+<text x="58" y="178" fill="#FF4D3D" font-family="monospace" font-size="20" letter-spacing="3">AI / ML ENGINEER</text>
+<path d="M58 204 H1040" stroke="url(#line)" stroke-width="1.5"/>
+<text x="58" y="246" fill="#E8E6DF" font-family="Arial,sans-serif" font-size="18">MACHINE LEARNING</text><text x="285" y="246" fill="#FF4D3D" font-size="20">◆</text><text x="320" y="246" fill="#E8E6DF" font-family="Arial,sans-serif" font-size="18">APPLIED AI</text><text x="485" y="246" fill="#FF4D3D" font-size="20">◆</text><text x="520" y="246" fill="#E8E6DF" font-family="Arial,sans-serif" font-size="18">RETRIEVAL SYSTEMS</text><text x="760" y="246" fill="#FF4D3D" font-size="20">◆</text><text x="795" y="246" fill="#E8E6DF" font-family="Arial,sans-serif" font-size="18">BACKEND ENGINEERING</text>
+<text x="1040" y="40" text-anchor="end" fill="#E8E6DF" opacity=".5" font-family="monospace" font-size="12">SYS.STATUS: BUILDING</text>
+</svg>
