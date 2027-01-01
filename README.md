@@ -293,25 +293,6 @@ Power BI · Streamlit
 
 ---
 
-## 📡 github telemetry
-
-<div align="center">
-
-<img
-  height="180"
-  src="https://github-stats-extended.vercel.app/api?username=DishaGirase&show_icons=true&hide_border=true&bg_color=20202A&title_color=FF4D3D&icon_color=FF4D3D&text_color=E8E6DF"
-  alt="GitHub statistics"
-/>
-
-<img
-  height="180"
-  src="https://github-stats-extended.vercel.app/api/top-langs/?username=DishaGirase&layout=compact&hide_border=true&bg_color=20202A&title_color=FF4D3D&text_color=E8E6DF"
-  alt="Most used programming languages"
-/>
-
-</div>
-
-
 ## 💬 let's talk
 
 <div align="center">
